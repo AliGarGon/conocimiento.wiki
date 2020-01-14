@@ -25,7 +25,7 @@
 * _meta tag_
    * **description** = descripción de la página 
 
-    `<meta name="Description" content="Tutorial html.Meta tags"/>`
+    html`<meta name="Description" content="Tutorial html.Meta tags"/>`
 
   *  ** language** = le indica al buscador el idioma en el que está escrita la pág español es es.
 
