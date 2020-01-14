@@ -22,18 +22,19 @@
 ```
  
 ***
-* _meta tag_
+
+* meta tag_
    * **description** = descripción de la página 
 
-    ```html
+```html
 <meta name="Description" content="Tutorial html.Meta tags"/>```
 
-  *  ** language** = le indica al buscador el idioma en el que está escrita la pág español es es.
+*  language = le indica al buscador el idioma en el que está escrita la pág español es es.
 
-     `<meta http-equiv=”Content-Language” content=”es”/>`
+<meta http-equiv=”Content-Language” content=”es”/>`
 
-   * ** distribución que queremos que se haga de nuestra web en Internet,distribuya por todo el mundo en **
-      **“content” indicaremos “global”.** 
+   * ****distribución que queremos que se haga de nuestra web en Internet,distribuya por todo el mundo en ****
+      ****“content” indicaremos “global”.****
  
   `     <meta name=”distribution” content=”global”/>`
 
