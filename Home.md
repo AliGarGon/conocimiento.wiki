@@ -2,15 +2,13 @@
 
 * estructura = 
 
-`<html>`
-
-`<head></head>`
-
-`<body>`
-
-`</body>`
-
-`</html>`
+```html
+<html>
+<head></head>
+<body>
+</body>
+</html>
+```
 
 
 ***
@@ -18,8 +16,10 @@
 
 * texto encabezado =  h1 h2
 
-      `<h1>Texto muy grande</h1>`
-      `<h6>Texto muy pequeño</h6>`
+```html
+<h1>Texto muy grande</h1>
+<h6>Texto muy pequeño</h6>
+```
  
 ***
 * _meta tag_
