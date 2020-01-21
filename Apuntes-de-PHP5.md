@@ -6,3 +6,5 @@
 
 `toSting` permite aplicar formato de cadena al objeto junto a print o echo.
 
+`getMessage` Devuelve mensaje de error de la clase excepción.
+
