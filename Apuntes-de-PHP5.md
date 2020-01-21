@@ -13,6 +13,7 @@
 **Iteradores** biblioteca de interfaces y clases. 
 La clase iterador es una interfaz incorporada que le permite realizar un buclepor todo lo que permita ejecutar bucles con una instrucción `foreach():
 tiene sus **propios métodos**:
+
 `Iterator: :current()` Devuelve el elemento actual,
 `Iterator: :key()`Devuelve la clave del elemento actual,
 `Iterator: :next()`Devuelve el puntero hasta el siguiente elemento.
